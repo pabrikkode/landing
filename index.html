@@ -1,0 +1,1208 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="PabrikKode - Software house terpercaya di Banjarmasin. Spesialis pembuatan website, landing page, company profile, aplikasi web, dan sistem informasi untuk bisnis Anda."
+    />
+    <meta
+      name="keywords"
+      content="jasa pembuatan website banjarmasin, software house banjarmasin, landing page banjarmasin, company profile website, sistem informasi banjarmasin, jasa web developer banjarmasin, pembuatan aplikasi web banjarmasin"
+    />
+    <title>
+      PabrikKode - Software House & Jasa Pembuatan Website Banjarmasin
+    </title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: {
+                50: "#fefce8",
+                100: "#fef9c3",
+                200: "#fef08a",
+                300: "#fde047",
+                400: "#facc15",
+                500: "#eab308",
+                600: "#ca8a04",
+                700: "#a16207",
+                800: "#854d0e",
+                900: "#713f12",
+              },
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .smooth-transition {
+        transition: all 0.3s ease;
+      }
+    </style>
+  </head>
+  <body class="font-sans text-gray-800 dark:text-gray-200 dark:bg-gray-900">
+    <!-- Navigation -->
+    <nav
+      class="bg-white dark:bg-gray-800 shadow-md fixed w-full top-0 z-50 smooth-transition"
+    >
+      <div class="container mx-auto px-6 py-4">
+        <div class="flex justify-between items-center">
+          <div class="text-2xl font-bold text-primary-500">
+            <span class="text-gray-800 dark:text-white">Pabrik</span
+            ><span class="text-primary-500">Kode</span>
+          </div>
+          <div class="hidden md:flex space-x-8 items-center">
+            <a
+              href="#beranda"
+              class="text-gray-700 dark:text-gray-300 hover:text-primary-500 smooth-transition"
+              >Beranda</a
+            >
+            <a
+              href="#layanan"
+              class="text-gray-700 dark:text-gray-300 hover:text-primary-500 smooth-transition"
+              >Layanan</a
+            >
+            <a
+              href="#tentang"
+              class="text-gray-700 dark:text-gray-300 hover:text-primary-500 smooth-transition"
+              >Tentang</a
+            >
+            <a
+              href="#portofolio"
+              class="text-gray-700 dark:text-gray-300 hover:text-primary-500 smooth-transition"
+              >Portfolio</a
+            >
+            <a
+              href="#testimoni"
+              class="text-gray-700 dark:text-gray-300 hover:text-primary-500 smooth-transition"
+              >Testimoni</a
+            >
+            <button
+              onclick="toggleDarkMode()"
+              class="text-gray-700 dark:text-gray-300 hover:text-primary-500"
+            >
+              <i class="fas fa-moon dark:hidden"></i>
+              <i class="fas fa-sun hidden dark:inline"></i>
+            </button>
+          </div>
+          <a
+            href="#kontak"
+            class="bg-primary-500 text-gray-900 px-6 py-2 rounded-full hover:bg-primary-600 font-semibold smooth-transition"
+            >Konsultasi Gratis</a
+          >
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section
+      id="beranda"
+      class="pt-24 pb-16 bg-gradient-to-br from-primary-50 to-yellow-100 dark:from-gray-800 dark:to-gray-900"
+    >
+      <div class="container mx-auto px-6">
+        <div class="flex flex-col md:flex-row items-center">
+          <div class="md:w-1/2 mb-8 md:mb-0">
+            <h1
+              class="text-4xl md:text-5xl font-bold text-gray-900 dark:text-white mb-6"
+            >
+              Bangun Bisnis Digital Anda Bersama Expert di Banjarmasin
+            </h1>
+            <p class="text-lg text-gray-700 dark:text-gray-300 mb-8">
+              Kami menghadirkan solusi digital yang powerful untuk
+              mengakselerasi pertumbuhan bisnis Anda. Dari konsep hingga
+              eksekusi, tim profesional kami siap merealisasikan visi digital
+              Anda dengan teknologi terdepan.
+            </p>
+            <div class="flex space-x-4">
+              <a
+                href="#kontak"
+                class="bg-primary-500 text-gray-900 px-8 py-3 rounded-full font-semibold hover:bg-primary-600 smooth-transition shadow-lg"
+                >Mulai Sekarang</a
+              >
+              <a
+                href="#layanan"
+                class="bg-gray-800 dark:bg-white text-white dark:text-gray-900 px-8 py-3 rounded-full font-semibold hover:bg-gray-700 dark:hover:bg-gray-100 smooth-transition"
+                >Lihat Layanan</a
+              >
+            </div>
+          </div>
+          <div class="md:w-1/2">
+            <img
+              src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=600&h=400&fit=crop"
+              alt="Tim Developer PabrikKode"
+              class="rounded-2xl shadow-2xl"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Values Section -->
+    <section class="py-16 bg-white dark:bg-gray-900">
+      <div class="container mx-auto px-6">
+        <h2 class="text-3xl font-bold text-center mb-4 dark:text-white">
+          Mengapa Memilih PabrikKode?
+        </h2>
+        <p class="text-center text-gray-600 dark:text-gray-400 mb-12">
+          Komitmen kami dalam memberikan excellence di setiap project
+        </p>
+
+        <div class="grid md:grid-cols-3 gap-8">
+          <div
+            class="bg-primary-50 dark:bg-gray-800 p-8 rounded-2xl text-center smooth-transition hover:shadow-xl"
+          >
+            <div
+              class="bg-primary-100 dark:bg-gray-700 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4"
+            >
+              <i
+                class="fas fa-bolt text-primary-600 dark:text-primary-400 text-2xl"
+              ></i>
+            </div>
+            <h3 class="text-xl font-bold mb-3 dark:text-white">
+              Fast & Efficient
+            </h3>
+            <p class="text-gray-600 dark:text-gray-400">
+              Development cepat dengan metodologi agile, memastikan project Anda
+              selesai tepat waktu tanpa mengorbankan kualitas.
+            </p>
+          </div>
+
+          <div
+            class="bg-primary-50 dark:bg-gray-800 p-8 rounded-2xl text-center smooth-transition hover:shadow-xl"
+          >
+            <div
+              class="bg-primary-100 dark:bg-gray-700 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4"
+            >
+              <i
+                class="fas fa-code text-primary-600 dark:text-primary-400 text-2xl"
+              ></i>
+            </div>
+            <h3 class="text-xl font-bold mb-3 dark:text-white">
+              Modern Technology
+            </h3>
+            <p class="text-gray-600 dark:text-gray-400">
+              Menggunakan tech stack terbaru dan best practices dalam setiap
+              line of code untuk performa optimal.
+            </p>
+          </div>
+
+          <div
+            class="bg-primary-50 dark:bg-gray-800 p-8 rounded-2xl text-center smooth-transition hover:shadow-xl"
+          >
+            <div
+              class="bg-primary-100 dark:bg-gray-700 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4"
+            >
+              <i
+                class="fas fa-handshake text-primary-600 dark:text-primary-400 text-2xl"
+              ></i>
+            </div>
+            <h3 class="text-xl font-bold mb-3 dark:text-white">Full Support</h3>
+            <p class="text-gray-600 dark:text-gray-400">
+              Dukungan penuh dari konsultasi, development, hingga maintenance
+              untuk memastikan sistem Anda always running smooth.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="tentang" class="py-16 bg-gray-50 dark:bg-gray-800">
+      <div class="container mx-auto px-6">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl font-bold mb-4 dark:text-white">
+            Tentang PabrikKode
+          </h2>
+          <p class="text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">
+            Partner terpercaya untuk kebutuhan digital transformation di
+            Banjarmasin dan sekitarnya
+          </p>
+        </div>
+
+        <div class="space-y-16">
+          <!-- Section 1 -->
+          <div class="flex flex-col md:flex-row items-center gap-8">
+            <div class="md:w-1/2">
+              <div
+                class="bg-primary-500 text-gray-900 px-4 py-2 rounded-full inline-block mb-4 font-semibold text-sm"
+              >
+                <i class="fas fa-rocket mr-2"></i>Digital Excellence
+              </div>
+              <h3 class="text-2xl font-bold mb-4 dark:text-white">
+                Mengubah Ide Menjadi Solusi Digital yang Powerful
+              </h3>
+              <p class="text-gray-600 dark:text-gray-400 mb-4">
+                PabrikKode adalah software house yang berdedikasi untuk
+                memberdayakan bisnis lokal Banjarmasin dengan teknologi digital
+                terkini. Kami percaya bahwa setiap bisnis, besar atau kecil,
+                berhak mendapatkan solusi digital yang berkualitas dan
+                terjangkau.
+              </p>
+              <ul class="space-y-2 text-gray-700 dark:text-gray-300">
+                <li>
+                  <i class="fas fa-check-circle text-primary-500 mr-2"></i>100%
+                  Custom Development sesuai kebutuhan bisnis
+                </li>
+                <li>
+                  <i class="fas fa-check-circle text-primary-500 mr-2"></i>Clean
+                  code & scalable architecture
+                </li>
+                <li>
+                  <i class="fas fa-check-circle text-primary-500 mr-2"></i
+                  >Security first approach untuk data protection
+                </li>
+              </ul>
+            </div>
+            <div class="md:w-1/2">
+              <img
+                src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600&h=400&fit=crop"
+                alt="Digital Excellence"
+                class="rounded-2xl shadow-2xl"
+              />
+            </div>
+          </div>
+
+          <!-- Section 2 -->
+          <div class="flex flex-col md:flex-row-reverse items-center gap-8">
+            <div class="md:w-1/2">
+              <h3 class="text-2xl font-bold mb-4 dark:text-white">
+                Transparansi & Komunikasi Tanpa Hambatan
+              </h3>
+              <p class="text-gray-600 dark:text-gray-400 mb-4">
+                Kami memahami bahwa komunikasi adalah kunci kesuksesan project.
+                Setiap tahap development akan kami update secara real-time,
+                sehingga Anda selalu tahu progress project Anda. No hidden cost,
+                no surprise fees.
+              </p>
+              <ul class="space-y-2 text-gray-700 dark:text-gray-300">
+                <li>
+                  <i class="fas fa-check-circle text-primary-500 mr-2"></i>Daily
+                  progress report via WhatsApp/Email
+                </li>
+                <li>
+                  <i class="fas fa-check-circle text-primary-500 mr-2"></i
+                  >Weekly demo untuk review fitur
+                </li>
+                <li>
+                  <i class="fas fa-check-circle text-primary-500 mr-2"></i
+                  >Revisi unlimited hingga Anda puas
+                </li>
+              </ul>
+            </div>
+            <div class="md:w-1/2">
+              <img
+                src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=600&h=400&fit=crop"
+                alt="Transparansi"
+                class="rounded-2xl shadow-2xl"
+              />
+            </div>
+          </div>
+
+          <!-- Section 3 -->
+          <div class="flex flex-col md:flex-row items-center gap-8">
+            <div class="md:w-1/2">
+              <h3 class="text-2xl font-bold mb-4 dark:text-white">
+                Data-Driven Decision Making
+              </h3>
+              <p class="text-gray-600 dark:text-gray-400 mb-4">
+                Setiap website dan aplikasi yang kami develop dilengkapi dengan
+                analytics dan monitoring tools. Anda bisa track performa bisnis,
+                user behavior, dan conversion metrics secara real-time untuk
+                mengambil keputusan strategis yang tepat.
+              </p>
+              <ul class="space-y-2 text-gray-700 dark:text-gray-300">
+                <li>
+                  <i class="fas fa-check-circle text-primary-500 mr-2"></i
+                  >Integrated analytics dashboard
+                </li>
+                <li>
+                  <i class="fas fa-check-circle text-primary-500 mr-2"></i
+                  >Custom report sesuai KPI bisnis
+                </li>
+                <li>
+                  <i class="fas fa-check-circle text-primary-500 mr-2"></i
+                  >Actionable insights untuk growth
+                </li>
+              </ul>
+            </div>
+            <div class="md:w-1/2">
+              <img
+                src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop"
+                alt="Data Analytics"
+                class="rounded-2xl shadow-2xl"
+              />
+            </div>
+          </div>
+
+          <!-- Section 4 -->
+          <div class="flex flex-col md:flex-row-reverse items-center gap-8">
+            <div class="md:w-1/2">
+              <h3 class="text-2xl font-bold mb-4 dark:text-white">
+                Long-Term Partnership
+              </h3>
+              <p class="text-gray-600 dark:text-gray-400 mb-4">
+                Hubungan kami dengan klien tidak berhenti setelah website
+                launching. Kami provide ongoing support, maintenance, dan
+                enhancement untuk memastikan sistem Anda tetap up-to-date dan
+                optimal. Think of us as your in-house tech team.
+              </p>
+              <ul class="space-y-2 text-gray-700 dark:text-gray-300">
+                <li>
+                  <i class="fas fa-check-circle text-primary-500 mr-2"></i>Free
+                  maintenance selama 3 bulan pertama
+                </li>
+                <li>
+                  <i class="fas fa-check-circle text-primary-500 mr-2"></i
+                  >Priority support response < 2 jam
+                </li>
+                <li>
+                  <i class="fas fa-check-circle text-primary-500 mr-2"></i>Free
+                  consultation untuk scaling & improvement
+                </li>
+              </ul>
+            </div>
+            <div class="md:w-1/2">
+              <img
+                src="https://images.unsplash.com/photo-1556761175-b413da4baf72?w=600&h=400&fit=crop"
+                alt="Partnership"
+                class="rounded-2xl shadow-2xl"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="layanan" class="py-16 bg-white dark:bg-gray-900">
+      <div class="container mx-auto px-6">
+        <h2 class="text-3xl font-bold text-center mb-4 dark:text-white">
+          Layanan Kami
+        </h2>
+        <p class="text-center text-gray-600 dark:text-gray-400 mb-12">
+          Solusi digital komprehensif untuk segala kebutuhan bisnis Anda
+        </p>
+
+        <div class="grid md:grid-cols-3 gap-8">
+          <!-- Service 1 -->
+          <div
+            class="bg-white dark:bg-gray-800 border-2 border-gray-200 dark:border-gray-700 rounded-2xl p-8 hover:border-primary-500 smooth-transition hover:shadow-2xl"
+          >
+            <div
+              class="bg-primary-100 dark:bg-gray-700 w-14 h-14 rounded-xl flex items-center justify-center mb-4"
+            >
+              <i
+                class="fas fa-mobile-alt text-primary-600 dark:text-primary-400 text-2xl"
+              ></i>
+            </div>
+            <h3 class="text-xl font-bold mb-3 dark:text-white">
+              Aplikasi Mobile & Web
+            </h3>
+            <p class="text-gray-600 dark:text-gray-400 mb-6">
+              Develop aplikasi mobile iOS/Android dan progressive web app yang
+              fast, reliable, dan user-friendly untuk menjangkau customer Anda
+              di mana saja.
+            </p>
+            <ul class="space-y-2 text-sm text-gray-700 dark:text-gray-300 mb-6">
+              <li>
+                <i
+                  class="fas fa-chevron-right text-primary-500 mr-2 text-xs"
+                ></i
+                >Native & Cross-platform Apps
+              </li>
+              <li>
+                <i
+                  class="fas fa-chevron-right text-primary-500 mr-2 text-xs"
+                ></i
+                >Progressive Web Apps (PWA)
+              </li>
+              <li>
+                <i
+                  class="fas fa-chevron-right text-primary-500 mr-2 text-xs"
+                ></i
+                >API Integration & Development
+              </li>
+            </ul>
+            <a
+              href="#kontak"
+              class="bg-gray-900 dark:bg-primary-500 text-white dark:text-gray-900 px-6 py-2 rounded-full inline-block hover:bg-gray-800 dark:hover:bg-primary-600 smooth-transition font-semibold"
+              >Pelajari Lebih Lanjut</a
+            >
+          </div>
+
+          <!-- Service 2 -->
+          <div
+            class="bg-white dark:bg-gray-800 border-2 border-primary-500 rounded-2xl p-8 smooth-transition hover:shadow-2xl relative"
+          >
+            <div
+              class="absolute -top-3 right-6 bg-primary-500 text-gray-900 px-4 py-1 rounded-full text-sm font-bold"
+            >
+              Most Popular
+            </div>
+            <div
+              class="bg-primary-100 dark:bg-gray-700 w-14 h-14 rounded-xl flex items-center justify-center mb-4"
+            >
+              <i
+                class="fas fa-laptop-code text-primary-600 dark:text-primary-400 text-2xl"
+              ></i>
+            </div>
+            <h3 class="text-xl font-bold mb-3 dark:text-white">
+              Website & Landing Page
+            </h3>
+            <p class="text-gray-600 dark:text-gray-400 mb-6">
+              Buat first impression yang memorable dengan website yang stunning
+              dan high-converting landing page yang dirancang untuk maximize
+              leads dan sales.
+            </p>
+            <ul class="space-y-2 text-sm text-gray-700 dark:text-gray-300 mb-6">
+              <li>
+                <i
+                  class="fas fa-chevron-right text-primary-500 mr-2 text-xs"
+                ></i
+                >Corporate Website & Profile
+              </li>
+              <li>
+                <i
+                  class="fas fa-chevron-right text-primary-500 mr-2 text-xs"
+                ></i
+                >High-Converting Landing Pages
+              </li>
+              <li>
+                <i
+                  class="fas fa-chevron-right text-primary-500 mr-2 text-xs"
+                ></i
+                >E-Commerce & Online Store
+              </li>
+            </ul>
+            <a
+              href="#kontak"
+              class="bg-primary-500 text-gray-900 px-6 py-2 rounded-full inline-block hover:bg-primary-600 smooth-transition font-semibold"
+              >Dapatkan Penawaran</a
+            >
+          </div>
+
+          <!-- Service 3 -->
+          <div
+            class="bg-white dark:bg-gray-800 border-2 border-gray-200 dark:border-gray-700 rounded-2xl p-8 hover:border-primary-500 smooth-transition hover:shadow-2xl"
+          >
+            <div
+              class="bg-primary-100 dark:bg-gray-700 w-14 h-14 rounded-xl flex items-center justify-center mb-4"
+            >
+              <i
+                class="fas fa-database text-primary-600 dark:text-primary-400 text-2xl"
+              ></i>
+            </div>
+            <h3 class="text-xl font-bold mb-3 dark:text-white">
+              Sistem Informasi Custom
+            </h3>
+            <p class="text-gray-600 dark:text-gray-400 mb-6">
+              Otomasi proses bisnis Anda dengan sistem informasi yang tailored
+              untuk operational excellence dan efisiensi maksimal.
+            </p>
+            <ul class="space-y-2 text-sm text-gray-700 dark:text-gray-300 mb-6">
+              <li>
+                <i
+                  class="fas fa-chevron-right text-primary-500 mr-2 text-xs"
+                ></i
+                >Enterprise Resource Planning (ERP)
+              </li>
+              <li>
+                <i
+                  class="fas fa-chevron-right text-primary-500 mr-2 text-xs"
+                ></i
+                >Customer Relationship Management (CRM)
+              </li>
+              <li>
+                <i
+                  class="fas fa-chevron-right text-primary-500 mr-2 text-xs"
+                ></i
+                >Inventory & Point of Sale System
+              </li>
+            </ul>
+            <a
+              href="#kontak"
+              class="bg-gray-900 dark:bg-primary-500 text-white dark:text-gray-900 px-6 py-2 rounded-full inline-block hover:bg-gray-800 dark:hover:bg-primary-600 smooth-transition font-semibold"
+              >Diskusi Project</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portofolio" class="py-16 bg-gray-50 dark:bg-gray-800">
+      <div class="container mx-auto px-6">
+        <h2 class="text-3xl font-bold text-center mb-4 dark:text-white">
+          Portfolio Project Kami
+        </h2>
+        <p class="text-center text-gray-600 dark:text-gray-400 mb-12">
+          Berbagai project yang telah kami kerjakan dengan hasil yang memuaskan
+        </p>
+
+        <div class="grid md:grid-cols-3 gap-8">
+          <!-- Portfolio 1 -->
+          <!-- <div class="bg-white dark:bg-gray-900 rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl smooth-transition">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&h=250&fit=crop" alt="SMA Smart" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <span class="bg-blue-100 dark:bg-blue-900 text-blue-600 dark:text-blue-300 text-xs px-3 py-1 rounded-full font-semibold">Education</span>
+                        <h3 class="text-xl font-bold mt-3 mb-2 dark:text-white">Sistem POS (Point of Sale) </h3>
+                        <p class="text-gray-600 dark:text-gray-400 text-sm mb-4">Platform manajemen akademik lengkap dengan sistem absensi online, nilai, jadwal, dan rapor digital yang terintegrasi.</p>
+                        <p class="text-xs text-gray-500 dark:text-gray-500">Banjarmasin • 2024</p>
+                    </div>
+                </div> -->
+
+          <!-- Portfolio 2 -->
+          <!-- <div class="bg-white dark:bg-gray-900 rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl smooth-transition">
+                    <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=400&h=250&fit=crop" alt="Kopi Banua" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <span class="bg-green-100 dark:bg-green-900 text-green-600 dark:text-green-300 text-xs px-3 py-1 rounded-full font-semibold">Hospitality</span>
+                        <h3 class="text-xl font-bold mt-3 mb-2 dark:text-white">Sistem Payroll Intira</h3>
+                        <p class="text-gray-600 dark:text-gray-400 text-sm mb-4">Website booking homestay & coffee shop dengan payment gateway integration dan real-time reservation management.</p>
+                        <p class="text-xs text-gray-500 dark:text-gray-500">Banjarmasin • 2024</p>
+                    </div>
+                </div> -->
+
+          <!-- Portfolio 1: Sistem POS (Point of Sale) -->
+
+          <div
+            class="bg-white dark:bg-gray-900 rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl smooth-transition"
+          >
+            <img
+              src="https://www.google.com/search?q=https://images.unsplash.com/photo-1556742049-0cfed4f6a45d%3Fw%3D400%26h%3D250%26fit%3Dcrop"
+              alt="Sistem POS"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-6">
+              <span
+                class="bg-blue-100 dark:bg-blue-900 text-blue-600 dark:text-blue-300 text-xs px-3 py-1 rounded-full font-semibold"
+                >Retail & Business</span
+              >
+              <h3 class="text-xl font-bold mt-3 mb-2 dark:text-white">
+                Sistem POS (Point of Sale)
+              </h3>
+              <p class="text-gray-600 dark:text-gray-400 text-sm mb-4">
+                Solusi manajemen kasir modern yang mencakup pencatatan transaksi
+                penjualan, manajemen stok inventaris secara real-time, dan
+                laporan laba-rugi otomatis.
+              </p>
+              <p class="text-xs text-gray-500 dark:text-gray-500">
+                Banjarmasin • 2024
+              </p>
+            </div>
+          </div>
+
+          <!-- Portfolio 2: Sistem Payroll Intira -->
+
+          <div
+            class="bg-white dark:bg-gray-900 rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl smooth-transition"
+          >
+            <img
+              src="https://www.google.com/search?q=https://images.unsplash.com/photo-1554224155-6726b3ff858f%3Fw%3D400%26h%3D250%26fit%3Dcrop"
+              alt="Sistem Payroll"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-6">
+              <span
+                class="bg-green-100 dark:bg-green-900 text-green-600 dark:text-green-300 text-xs px-3 py-1 rounded-full font-semibold"
+                >Human Resources</span
+              >
+              <h3 class="text-xl font-bold mt-3 mb-2 dark:text-white">
+                Sistem Payroll Intira
+              </h3>
+              <p class="text-gray-600 dark:text-gray-400 text-sm mb-4">
+                Sistem otomasi penggajian karyawan yang mengelola data absensi,
+                perhitungan tunjangan, potongan pajak, hingga pembuatan slip
+                gaji digital secara akurat.
+              </p>
+              <p class="text-xs text-gray-500 dark:text-gray-500">
+                Banjarmasin • 2024
+              </p>
+            </div>
+          </div>
+
+          <!-- Portfolio 3 -->
+          <div
+            class="bg-white dark:bg-gray-900 rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl smooth-transition"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1559136555-9303baea8ebd?w=400&h=250&fit=crop"
+              alt="Donasi Platform"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-6">
+              <span
+                class="bg-red-100 dark:bg-red-900 text-red-600 dark:text-red-300 text-xs px-3 py-1 rounded-full font-semibold"
+                >Non-Profit</span
+              >
+              <h3 class="text-xl font-bold mt-3 mb-2 dark:text-white">
+                Platform Donasi Online
+              </h3>
+              <p class="text-gray-600 dark:text-gray-400 text-sm mb-4">
+                Aplikasi crowdfunding dengan multi payment gateway, tracking
+                transparansi donasi, dan automated reporting system.
+              </p>
+              <p class="text-xs text-gray-500 dark:text-gray-500">
+                Kalimantan Selatan • 2024
+              </p>
+            </div>
+          </div>
+
+          <!-- Portfolio 4 -->
+          <div
+            class="bg-white dark:bg-gray-900 rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl smooth-transition"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=400&h=250&fit=crop"
+              alt="E-Learning"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-6">
+              <span
+                class="bg-purple-100 dark:bg-purple-900 text-purple-600 dark:text-purple-300 text-xs px-3 py-1 rounded-full font-semibold"
+                >E-Learning</span
+              >
+              <h3 class="text-xl font-bold mt-3 mb-2 dark:text-white">
+                LMS Platform
+              </h3>
+              <p class="text-gray-600 dark:text-gray-400 text-sm mb-4">
+                Learning management system dengan video streaming, interactive
+                quiz, progress tracking, dan certificate generator.
+              </p>
+              <p class="text-xs text-gray-500 dark:text-gray-500">
+                Banjarmasin • 2023
+              </p>
+            </div>
+          </div>
+
+          <!-- Portfolio 5 -->
+          <div
+            class="bg-white dark:bg-gray-900 rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl smooth-transition"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1487058792275-0ad4aaf24ca7?w=400&h=250&fit=crop"
+              alt="Coffee Shop"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-6">
+              <span
+                class="bg-yellow-100 dark:bg-yellow-900 text-yellow-600 dark:text-yellow-300 text-xs px-3 py-1 rounded-full font-semibold"
+                >F&B</span
+              >
+              <h3 class="text-xl font-bold mt-3 mb-2 dark:text-white">
+                Ibu Witra Coffee
+              </h3>
+              <p class="text-gray-600 dark:text-gray-400 text-sm mb-4">
+                Modern landing page untuk coffee shop dengan digital menu,
+                WhatsApp ordering integration, dan location map.
+              </p>
+              <p class="text-xs text-gray-500 dark:text-gray-500">
+                Banjarmasin • 2023
+              </p>
+            </div>
+          </div>
+
+          <!-- Portfolio 6 -->
+          <div
+            class="bg-white dark:bg-gray-900 rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl smooth-transition"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1460353581641-37baddab0fa2?w=400&h=250&fit=crop"
+              alt="Sneaker Store"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-6">
+              <span
+                class="bg-indigo-100 dark:bg-indigo-900 text-indigo-600 dark:text-indigo-300 text-xs px-3 py-1 rounded-full font-semibold"
+                >E-Commerce</span
+              >
+              <h3 class="text-xl font-bold mt-3 mb-2 dark:text-white">
+                Sneakermu Reseller
+              </h3>
+              <p class="text-gray-600 dark:text-gray-400 text-sm mb-4">
+                E-commerce website untuk sneaker reseller dengan product
+                catalog, size checker, dan marketplace integration.
+              </p>
+              <p class="text-xs text-gray-500 dark:text-gray-500">
+                Banjarmasin • 2023
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimoni" class="py-16 bg-white dark:bg-gray-900">
+      <div class="container mx-auto px-6">
+        <h2 class="text-3xl font-bold text-center mb-4 dark:text-white">
+          Kata Mereka tentang Kami
+        </h2>
+        <p class="text-center text-gray-600 dark:text-gray-400 mb-12">
+          Kepercayaan klien adalah prioritas utama kami
+        </p>
+
+        <div class="grid md:grid-cols-3 gap-8">
+          <!-- Testimonial 1 -->
+          <div
+            class="bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-2xl p-6 smooth-transition hover:shadow-xl"
+          >
+            <div class="flex mb-4">
+              <i class="fas fa-star text-primary-500"></i>
+              <i class="fas fa-star text-primary-500"></i>
+              <i class="fas fa-star text-primary-500"></i>
+              <i class="fas fa-star text-primary-500"></i>
+              <i class="fas fa-star text-primary-500"></i>
+            </div>
+            <p class="text-gray-700 dark:text-gray-300 mb-4 italic">
+              "Sistem akademik yang dibuat PabrikKode benar-benar memudahkan
+              pekerjaan kami. Interface-nya intuitif dan support team mereka
+              sangat responsif. Highly recommended untuk sekolah yang ingin go
+              digital!"
+            </p>
+            <div class="flex items-center">
+              <img
+                src="https://ui-avatars.com/api/?name=Ahmad+Fauzi&background=eab308&color=fff"
+                alt="Ahmad Fauzi"
+                class="w-12 h-12 rounded-full mr-3"
+              />
+              <div>
+                <p class="font-semibold dark:text-white">Ahmad Fauzi</p>
+                <p class="text-sm text-gray-500 dark:text-gray-400">
+                  Kepala Sekolah SMA Smart
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 2 -->
+          <div
+            class="bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-2xl p-6 smooth-transition hover:shadow-xl"
+          >
+            <div class="flex mb-4">
+              <i class="fas fa-star text-primary-500"></i>
+              <i class="fas fa-star text-primary-500"></i>
+              <i class="fas fa-star text-primary-500"></i>
+              <i class="fas fa-star text-primary-500"></i>
+              <i class="fas fa-star text-primary-500"></i>
+            </div>
+            <p class="text-gray-700 dark:text-gray-300 mb-4 italic">
+              "Website kami sekarang jauh lebih modern dan customer engagement
+              meningkat drastis! Tim PabrikKode sangat profesional dan patient
+              dalam mendengarkan kebutuhan kami. Worth every penny!"
+            </p>
+            <div class="flex items-center">
+              <img
+                src="https://ui-avatars.com/api/?name=Siti+Nurhaliza&background=10B981&color=fff"
+                alt="Siti Nurhaliza"
+                class="w-12 h-12 rounded-full mr-3"
+              />
+              <div>
+                <p class="font-semibold dark:text-white">Siti Nurhaliza</p>
+                <p class="text-sm text-gray-500 dark:text-gray-400">
+                  Owner Kopi Banua Homestay
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 3 -->
+          <div
+            class="bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-2xl p-6 smooth-transition hover:shadow-xl"
+          >
+            <div class="flex mb-4">
+              <i class="fas fa-star text-primary-500"></i>
+              <i class="fas fa-star text-primary-500"></i>
+              <i class="fas fa-star text-primary-500"></i>
+              <i class="fas fa-star text-primary-500"></i>
+              <i class="fas fa-star text-primary-500"></i>
+            </div>
+            <p class="text-gray-700 dark:text-gray-300 mb-4 italic">
+              "Sistem inventory yang dibangun sangat membantu operasional kami.
+              Real-time tracking dan reporting feature-nya game changer. Terima
+              kasih PabrikKode untuk solusi yang excellent!"
+            </p>
+            <div class="flex items-center">
+              <img
+                src="https://ui-avatars.com/api/?name=Bambang+Susilo&background=EF4444&color=fff"
+                alt="Bambang Susilo"
+                class="w-12 h-12 rounded-full mr-3"
+              />
+              <div>
+                <p class="font-semibold dark:text-white">Bambang Susilo</p>
+                <p class="text-sm text-gray-500 dark:text-gray-400">
+                  Direktur PT Maju Jaya
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section
+      class="py-16 bg-gradient-to-r from-primary-500 to-yellow-500 text-gray-900"
+    >
+      <div class="container mx-auto px-6 text-center">
+        <h2 class="text-3xl md:text-4xl font-bold mb-4">
+          Ready to Transform Your Business?
+        </h2>
+        <p class="text-lg mb-8 max-w-2xl mx-auto">
+          Jadwalkan konsultasi gratis dengan tim kami dan dapatkan solusi
+          digital terbaik untuk bisnis Anda di Banjarmasin. No obligation, just
+          possibilities!
+        </p>
+        <div class="flex flex-col sm:flex-row justify-center gap-4">
+          <a
+            href="https://wa.me/6289530203497"
+            class="bg-green-600 text-white px-8 py-4 rounded-full font-semibold hover:bg-green-700 inline-flex items-center justify-center smooth-transition shadow-lg"
+          >
+            <i class="fab fa-whatsapp mr-2 text-2xl"></i>Chat via WhatsApp
+          </a>
+          <a
+            href="mailto:hello@pabrikkode.com"
+            class="bg-gray-900 text-white px-8 py-4 rounded-full font-semibold hover:bg-gray-800 inline-flex items-center justify-center smooth-transition shadow-lg"
+          >
+            <i class="fas fa-envelope mr-2"></i>Email Kami
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="kontak" class="py-16 bg-white dark:bg-gray-900">
+      <div class="container mx-auto px-6">
+        <h2 class="text-3xl font-bold text-center mb-12 dark:text-white">
+          Hubungi Kami
+        </h2>
+
+        <div class="grid md:grid-cols-2 gap-12">
+          <div>
+            <h3 class="text-2xl font-bold mb-4 dark:text-white">
+              Mari Diskusi Project Anda
+            </h3>
+            <p class="text-gray-600 dark:text-gray-400 mb-6">
+              Kami siap membantu mewujudkan visi digital Anda. Hubungi kami
+              untuk konsultasi gratis dan penawaran terbaik.
+            </p>
+
+            <div class="space-y-4">
+              <div class="flex items-start">
+                <div
+                  class="bg-primary-100 dark:bg-gray-800 w-12 h-12 rounded-full flex items-center justify-center mr-4 flex-shrink-0"
+                >
+                  <i
+                    class="fas fa-map-marker-alt text-primary-600 dark:text-primary-400"
+                  ></i>
+                </div>
+                <div>
+                  <p class="font-semibold dark:text-white">Alamat</p>
+                  <p class="text-gray-600 dark:text-gray-400">
+                    Banjarmasin, Kalimantan Selatan, Indonesia
+                  </p>
+                </div>
+              </div>
+
+              <div class="flex items-start">
+                <div
+                  class="bg-primary-100 dark:bg-gray-800 w-12 h-12 rounded-full flex items-center justify-center mr-4 flex-shrink-0"
+                >
+                  <i
+                    class="fas fa-phone text-primary-600 dark:text-primary-400"
+                  ></i>
+                </div>
+                <div>
+                  <p class="font-semibold dark:text-white">Telepon</p>
+                  <p class="text-gray-600 dark:text-gray-400">
+                    +62 812-3456-7890
+                  </p>
+                </div>
+              </div>
+
+              <div class="flex items-start">
+                <div
+                  class="bg-primary-100 dark:bg-gray-800 w-12 h-12 rounded-full flex items-center justify-center mr-4 flex-shrink-0"
+                >
+                  <i
+                    class="fas fa-envelope text-primary-600 dark:text-primary-400"
+                  ></i>
+                </div>
+                <div>
+                  <p class="font-semibold dark:text-white">Email</p>
+                  <p class="text-gray-600 dark:text-gray-400">
+                    hello@pabrikkode.com
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-8">
+              <p class="font-semibold mb-3 dark:text-white">Follow Us</p>
+              <div class="flex space-x-4">
+                <a
+                  href="#"
+                  class="bg-primary-100 dark:bg-gray-800 w-10 h-10 rounded-full flex items-center justify-center hover:bg-primary-500 dark:hover:bg-primary-500 smooth-transition"
+                >
+                  <i
+                    class="fab fa-instagram text-primary-600 dark:text-primary-400 hover:text-white"
+                  ></i>
+                </a>
+                <a
+                  href="#"
+                  class="bg-primary-100 dark:bg-gray-800 w-10 h-10 rounded-full flex items-center justify-center hover:bg-primary-500 dark:hover:bg-primary-500 smooth-transition"
+                >
+                  <i
+                    class="fab fa-facebook text-primary-600 dark:text-primary-400 hover:text-white"
+                  ></i>
+                </a>
+                <a
+                  href="#"
+                  class="bg-primary-100 dark:bg-gray-800 w-10 h-10 rounded-full flex items-center justify-center hover:bg-primary-500 dark:hover:bg-primary-500 smooth-transition"
+                >
+                  <i
+                    class="fab fa-linkedin text-primary-600 dark:text-primary-400 hover:text-white"
+                  ></i>
+                </a>
+                <a
+                  href="#"
+                  class="bg-primary-100 dark:bg-gray-800 w-10 h-10 rounded-full flex items-center justify-center hover:bg-primary-500 dark:hover:bg-primary-500 smooth-transition"
+                >
+                  <i
+                    class="fab fa-github text-primary-600 dark:text-primary-400 hover:text-white"
+                  ></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-gray-50 dark:bg-gray-800 p-8 rounded-2xl">
+            <form class="space-y-4">
+              <div>
+                <label class="block text-sm font-semibold mb-2 dark:text-white"
+                  >Nama Lengkap</label
+                >
+                <input
+                  type="text"
+                  class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-600 dark:bg-gray-700 dark:text-white focus:outline-none focus:border-primary-500"
+                  placeholder="John Doe"
+                />
+              </div>
+
+              <div>
+                <label class="block text-sm font-semibold mb-2 dark:text-white"
+                  >Email</label
+                >
+                <input
+                  type="email"
+                  class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-600 dark:bg-gray-700 dark:text-white focus:outline-none focus:border-primary-500"
+                  placeholder="john@example.com"
+                />
+              </div>
+
+              <div>
+                <label class="block text-sm font-semibold mb-2 dark:text-white"
+                  >No. WhatsApp</label
+                >
+                <input
+                  type="tel"
+                  class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-600 dark:bg-gray-700 dark:text-white focus:outline-none focus:border-primary-500"
+                  placeholder="08123456789"
+                />
+              </div>
+
+              <div>
+                <label class="block text-sm font-semibold mb-2 dark:text-white"
+                  >Layanan yang Dibutuhkan</label
+                >
+                <select
+                  class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-600 dark:bg-gray-700 dark:text-white focus:outline-none focus:border-primary-500"
+                >
+                  <option>Website & Landing Page</option>
+                  <option>Aplikasi Mobile</option>
+                  <option>Sistem Informasi</option>
+                  <option>E-Commerce</option>
+                  <option>Lainnya</option>
+                </select>
+              </div>
+
+              <div>
+                <label class="block text-sm font-semibold mb-2 dark:text-white"
+                  >Pesan</label
+                >
+                <textarea
+                  rows="4"
+                  class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-600 dark:bg-gray-700 dark:text-white focus:outline-none focus:border-primary-500"
+                  placeholder="Ceritakan tentang project Anda..."
+                ></textarea>
+              </div>
+
+              <button
+                type="submit"
+                class="w-full bg-primary-500 text-gray-900 py-3 rounded-full font-semibold hover:bg-primary-600 smooth-transition"
+              >
+                Kirim Pesan
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-12">
+      <div class="container mx-auto px-6">
+        <div class="grid md:grid-cols-4 gap-8 mb-8">
+          <div>
+            <h3 class="text-2xl font-bold text-primary-500 mb-4">PabrikKode</h3>
+            <p class="text-gray-400 mb-4">
+              Software house terpercaya di Banjarmasin untuk solusi digital
+              bisnis Anda.
+            </p>
+            <div class="flex space-x-3">
+              <a href="#" class="hover:text-primary-500 smooth-transition"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a href="#" class="hover:text-primary-500 smooth-transition"
+                ><i class="fab fa-facebook"></i
+              ></a>
+              <a href="#" class="hover:text-primary-500 smooth-transition"
+                ><i class="fab fa-linkedin"></i
+              ></a>
+              <a href="#" class="hover:text-primary-500 smooth-transition"
+                ><i class="fab fa-github"></i
+              ></a>
+            </div>
+          </div>
+
+          <div>
+            <h4 class="font-bold text-white mb-4">Layanan</h4>
+            <ul class="space-y-2">
+              <li>
+                <a
+                  href="#layanan"
+                  class="hover:text-primary-500 smooth-transition"
+                  >Website Development</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#layanan"
+                  class="hover:text-primary-500 smooth-transition"
+                  >Mobile Apps</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#layanan"
+                  class="hover:text-primary-500 smooth-transition"
+                  >Sistem Informasi</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#layanan"
+                  class="hover:text-primary-500 smooth-transition"
+                  >E-Commerce</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="font-bold text-white mb-4">Perusahaan</h4>
+            <ul class="space-y-2">
+              <li>
+                <a
+                  href="#tentang"
+                  class="hover:text-primary-500 smooth-transition"
+                  >Tentang Kami</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#portofolio"
+                  class="hover:text-primary-500 smooth-transition"
+                  >Portfolio</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#testimoni"
+                  class="hover:text-primary-500 smooth-transition"
+                  >Testimoni</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#kontak"
+                  class="hover:text-primary-500 smooth-transition"
+                  >Hubungi Kami</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="font-bold text-white mb-4">Kontak</h4>
+            <ul class="space-y-2">
+              <li class="flex items-start">
+                <i class="fas fa-map-marker-alt mr-2 mt-1 text-primary-500"></i>
+                <span>Banjarmasin, Kalimantan Selatan</span>
+              </li>
+              <li class="flex items-center">
+                <i class="fas fa-phone mr-2 text-primary-500"></i>
+                <span>+62 812-3456-7890</span>
+              </li>
+              <li class="flex items-center">
+                <i class="fas fa-envelope mr-2 text-primary-500"></i>
+                <span>hello@pabrikkode.com</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="border-t border-gray-800 pt-8 text-center">
+          <p>
+            &copy; 2024 PabrikKode. All rights reserved. Made with
+            <i class="fas fa-heart text-red-500"></i> in Banjarmasin
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Dark Mode Toggle
+      function toggleDarkMode() {
+        document.documentElement.classList.toggle("dark");
+        localStorage.setItem(
+          "darkMode",
+          document.documentElement.classList.contains("dark")
+        );
+      }
+
+      // Check for saved dark mode preference
+      if (localStorage.getItem("darkMode") === "true") {
+        document.documentElement.classList.add("dark");
+      }
+
+      // Smooth scroll
+      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener("click", function (e) {
+          e.preventDefault();
+          const target = document.querySelector(this.getAttribute("href"));
+          if (target) {
+            target.scrollIntoView({ behavior: "smooth", block: "start" });
+          }
+        });
+      });
+    </script>
+  </body>
+</html>
